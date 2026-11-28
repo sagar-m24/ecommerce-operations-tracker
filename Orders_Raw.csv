@@ -1,0 +1,43 @@
+Order_ID,Order_Date,Customer_City,Product_Category,Order_Amount,Status
+ORD-1001,2026-11-01,Bhubaneswar,Electronics,4500,Delivered
+ORD-1002,2026-11-01,cuttack,Apparel,1200,Returned
+ORD-1003,2026-11-01,BBSR,Home & Kitchen,2800,Delivered
+ORD-1004,2026-11-02,kolkata,Electronics,8900,Delivered
+ORD-1005,2026-11-02,Rourkela,Footwear,1500,Cancelled
+ORD-1006,2026-11-02,bhubaneswar,Apparel,950,Delivered
+ORD-1007,2026-11-03,Kolkata,Electronics,12500,Returned
+ORD-1008,2026-11-03,Cuttack,Home & Kitchen,3200,Delivered
+ORD-1009,2026-11-03,Puri,Footwear,1800,Delivered
+ORD-1010,2026-11-04,BBSR,Electronics,6200,Returned
+ORD-1011,2026-11-04,Sambalpur,Apparel,1100,Delivered
+ORD-1012,2026-11-04,Bhubaneswar,Home & Kitchen,4100,Delivered
+ORD-1013,2026-11-05,kolkata,Footwear,2200,Returned
+ORD-1014,2026-11-05,Cuttack,Electronics,15000,Delivered
+ORD-1015,2026-11-05,Puri,Apparel,850,Cancelled
+ORD-1015,2026-11-05,Puri,Apparel,850,Cancelled
+ORD-1016,2026-11-06,Bhubaneswar,Footwear,2600,Delivered
+ORD-1017,2026-11-06,Rourkela,Electronics,7400,Returned
+ORD-1018,2026-11-06,BBSR,Apparel,1350,Delivered
+ORD-1019,2026-11-07,Kolkata,Home & Kitchen,3900,Delivered
+ORD-1020,2026-11-07,Cuttack,Footwear,1950,Returned
+ORD-1021,2026-11-08,bhubaneswar,Electronics,9200,Delivered
+ORD-1022,2026-11-08,Sambalpur,Home & Kitchen,2750,Delivered
+ORD-1023,2026-11-08,Puri,Electronics,5400,Returned
+ORD-1024,2026-11-09,Kolkata,Apparel,1600,Delivered
+ORD-1025,2026-11-09,Bhubaneswar,Home & Kitchen,3100,Delivered
+ORD-1026,2026-11-10,cuttack,Footwear,2100,Delivered
+ORD-1027,2026-11-10,Rourkela,Electronics,11200,Returned
+ORD-1028,2026-11-10,BBSR,Apparel,1450,Delivered
+ORD-1028,2026-11-10,BBSR,Apparel,1450,Delivered
+ORD-1029,2026-11-11,Kolkata,Electronics,6800,Delivered
+ORD-1030,2026-11-11,Bhubaneswar,Footwear,2900,Returned
+ORD-1031,2026-11-12,Cuttack,Home & Kitchen,3600,Delivered
+ORD-1032,2026-11-12,Puri,Apparel,990,Delivered
+ORD-1033,2026-11-12,Sambalpur,Electronics,8100,Cancelled
+ORD-1034,2026-11-13,Bhubaneswar,Electronics,13400,Delivered
+ORD-1035,2026-11-13,Kolkata,Footwear,2400,Returned
+ORD-1036,2026-11-14,Cuttack,Apparel,1750,Delivered
+ORD-1037,2026-11-14,Rourkela,Home & Kitchen,4300,Delivered
+ORD-1038,2026-11-14,BBSR,Electronics,5900,Returned
+ORD-1039,2026-11-15,Puri,Footwear,1650,Delivered
+ORD-1040,2026-11-15,Bhubaneswar,Apparel,2150,Delivered
